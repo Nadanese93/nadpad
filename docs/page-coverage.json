@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "sdk": "0.3.9",
+  "chainId": 91342,
+  "pageCount": 27,
+  "mode": "DEMO",
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "route": "/",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "explore",
+      "title": "Explore launches",
+      "route": "/launches",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "watchlist",
+      "title": "Watchlist",
+      "route": "/watchlist",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "token",
+      "title": "Token detail and trading",
+      "route": "/launch/[chainId]/[token]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "create",
+      "title": "Create a token",
+      "route": "/create",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "create-result",
+      "title": "Creation result and recovery",
+      "route": "/create/result/[chainId]/[hash]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "profile",
+      "title": "Public creator / wallet profile",
+      "route": "/profile/[chainId]/[address]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "portfolio",
+      "title": "My portfolio",
+      "route": "/portfolio",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "activity",
+      "title": "Activity and updates",
+      "route": "/activity",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "creator",
+      "title": "My launches",
+      "route": "/creator",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "creator-launch",
+      "title": "Manage one launch",
+      "route": "/creator/[chainId]/[token]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "revenue",
+      "title": "Revenue and claims",
+      "route": "/revenue",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "vesting",
+      "title": "Token releases",
+      "route": "/vesting",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "vesting-lock",
+      "title": "Release schedule detail",
+      "route": "/vesting/[chainId]/[lock]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "liquidity",
+      "title": "Liquidity overview",
+      "route": "/liquidity",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "liquidity-position",
+      "title": "Manage a liquidity position",
+      "route": "/liquidity/[chainId]/[model]/[positionKey]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "earn",
+      "title": "Earn and distributions",
+      "route": "/earn",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "earn-module",
+      "title": "Program detail and exit",
+      "route": "/earn/[module]/[chainId]/[contract]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "transaction",
+      "title": "Transaction receipt and recovery",
+      "route": "/transactions/[chainId]/[hash]",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "settings",
+      "title": "My settings",
+      "route": "/settings",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "getting-started",
+      "title": "Get started and connect",
+      "route": "/get-started",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "help",
+      "title": "Help and support",
+      "route": "/help",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "terms",
+      "title": "Service terms",
+      "route": "/terms",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy information",
+      "route": "/privacy",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "operator",
+      "title": "Operator workspace",
+      "route": "/operator",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "terminal",
+      "title": "Launch terminal",
+      "route": "/terminal",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    },
+    {
+      "id": "rewards",
+      "title": "Points and rewards",
+      "route": "/rewards",
+      "status": "implemented-not-live-verified",
+      "notes": "DEMO sample data; live GIWA reads not wired yet"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "discover-trade",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "save-return",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "creator-profile",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "create-resume",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "graduation",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "vesting-claim",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "liquidity-exit",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "earn-exit",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "operator-support",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "preferences-help",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "terminal-discovery",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    },
+    {
+      "id": "rewards",
+      "status": "implemented-not-live-verified",
+      "notes": "Journey UI present; live-chain steps need GIWA mode + wallet"
+    }
+  ]
+}
