@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "sdk": "0.3.9",
+  "chainId": 91342,
+  "mode": "DEMO",
+  "summary": "203-command SDK inventory summarized by module. Full per-command mapping is future work; statuses below are honest for this build.",
+  "modules": [
+    {
+      "module": "ALC launch + graduation",
+      "status": "implemented-not-live-verified",
+      "evidence": "Offline config validation passes (validateALCSegmentedConfigV3); 6.5 WETH target; Config #6 blocked; DEMO trade quotes via @ammora-protocol/math"
+    },
+    {
+      "module": "ALMM bin liquidity",
+      "status": "implemented-not-live-verified",
+      "evidence": "Sample positions listed; add/remove/claim are DEMO-unavailable with reason"
+    },
+    {
+      "module": "ARL range liquidity",
+      "status": "implemented-not-live-verified",
+      "evidence": "Sample full-range position listed; live actions need GIWA mode"
+    },
+    {
+      "module": "AFS fee sharing",
+      "status": "implemented-not-live-verified",
+      "evidence": "Claimable fees shown as DEMO sample; live vault read needs GIWA mode"
+    },
+    {
+      "module": "Vesting / releases",
+      "status": "implemented-not-live-verified",
+      "evidence": "Release locks listed with schedules; claims are DEMO-reviewed only"
+    },
+    {
+      "module": "Earn programs",
+      "status": "implemented-not-live-verified",
+      "evidence": "Modules listed with capability states; staking/exit need GIWA mode"
+    },
+    {
+      "module": "Operator / deployment",
+      "status": "reference-only",
+      "evidence": "Dry-run preview only; no hosting target configured"
+    }
+  ]
+}
